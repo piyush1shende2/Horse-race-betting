@@ -1,0 +1,6 @@
+{
+  "name": "Betting Boose",
+  "description": "A premium, interactive horse race gambling companion dashboard featuring live turf race simulations, authentic IndiaRace card formats, specialized wagering pools (Win, Place, Second Horse Pool - SHP), and professional jockeys and jockeys portfolios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
